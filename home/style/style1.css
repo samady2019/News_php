@@ -1,0 +1,124 @@
+body{
+    font-family: 'battambang',cursive;
+    /* padding-top: 56px; */
+    padding-top: 60px;
+}
+div{
+    box-sizing: border-box;
+
+}
+h1,h2,h3,p,ul{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+.img-box img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.bar1{
+    background-color: #0e496b;
+}
+.menu-bar ul li{
+    float: left;
+
+}
+.menu-bar ul li a{
+    display: block;
+    padding: 15px;
+    color: white;
+    /* font-weight: bold; */
+    text-decoration: none;
+    font-family: 'Koulen', cursive;
+    font-size: 17px;
+}
+.menu-bar ul li a:hover{
+    color: #ffb72d;
+}
+.news-box{
+    width: 100%;
+    height: 200px;
+    /* background-color: thistle; */
+    margin-top: 8px;
+    float: left;
+    color: black;
+    display: block;
+    /* overflow: hidden;
+    position: relative; */
+  
+}
+.news-box:hover{
+    color: #A52A2A;
+}
+/* .news-box:hover .img-box{
+    transform: scale(1.1);
+} */
+.news-box .img-box{
+    width: 35%;
+    height: 100%;
+    float: left;
+   
+}
+.news-box .txt-box{
+    width: 65%;
+    height: 100%;
+    float: left;
+    padding: 8px;
+    font-family: 'battambang',cursive;
+    font-weight: 800;
+    background-size: cover;
+    /* transition: all 1.1s; */
+}
+.news-box .txt-box h1{
+    font-size: 18px;
+    font-family: 'Koulen', cursive;
+    color: #0e496b;
+}
+.menu-bar ul li a.active{
+    color: #ffb72d;
+}
+#btnMore{
+    display: inline-block;
+    background-color: brown;
+    color: white;
+    padding: 7px 13px;
+    font-size: 12px;
+    cursor: pointer;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+.detail-container h1{
+    font-size: 28px;
+    line-height: 32px;
+    padding: 15px 0;
+    border-bottom: 2px solid #ffb72d;
+    margin-bottom: 15px;
+    font-weight: bolder;
+}
+.detail-container p{
+    font-size: 18px;
+    line-height: 32px;
+    font-family: 'battambang',cursive;
+    font-weight: bold;
+}
+.ads3 ul{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+.ads3 ul li{
+    float: left;
+    width: 100%;
+}
+.ads3 ul li a img{
+    margin-top: 5px;
+    width: 100%;
+    height: 100%;
+}
+.ads3 ul li iframe{
+    margin-top: 5px;
+    float: left;
+    width: 100%;
+}
